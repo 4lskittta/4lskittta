@@ -5,10 +5,10 @@ Computer science student at Toyohashi University of Technology, Japan, graduatin
 ## Projects
 
 - **[Nahia](https://github.com/4lskittta/nahia)** ([nahia.net](https://nahia.net)): a private communication app for Mongolian kindergartens. Access rules live in the database, so parents can only read their own child's data. TypeScript, Next.js, PostgreSQL (Supabase).
-- **[SSH attack detection](https://github.com/4lskittta/ssh-attack-detection)**: my graduation research. A honeypot pipeline that recorded 112,425 login attempts, and a model that flags attacking IP addresses. Python, XGBoost, Docker, ClickHouse.
+- **[SSH attack detection](https://github.com/4lskittta/ssh-attack-detection)**: my graduation research. A honeypot pipeline that recorded 112,425 login attempts, and an experiment in flagging suspicious IP addresses. Python, XGBoost, Docker, ClickHouse.
 
 ## Skills
 
 - Python, C, C++, TypeScript
-- AtCoder Cyan, paiza rank S
+- [AtCoder](https://atcoder.jp/users/buyna13) Cyan, paiza rank S
 - Mongolian, Japanese (JLPT N1), English (TOEIC 910)
